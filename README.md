@@ -1,5 +1,32 @@
-# Deedforged PDF Library
+# Deedforged PDF Library — v0.3.7
 
-Official standalone rulebooks and starter adventures by Kurt Palmer. The Foundry system is maintained separately in [DeedForged-system](https://github.com/Allucardus/DeedForged-system).
+Official standalone playtest books by Kurt Palmer. The Foundry system is maintained separately in [DeedForged-system](https://github.com/Allucardus/DeedForged-system).
 
-The playtest books will be added in a separate release commit. Game mechanics are ORC Licensed Material; brand, original artwork and stories are Reserved Material. See the included ORC notice and official license.
+## Start here
+- [Starter Rules](Deedforged_Starter_Rules.pdf)
+- [Universal Core](Deedforged_Universal_Core_Rules.pdf)
+- [Current origin traits & languages rule](Deedforged_Origin_Traits_and_Languages.pdf) — supersedes earlier origin rules.
+
+## All books and references
+- [Deedforged Ancestries and Origins](Deedforged_Ancestries_and_Origins.pdf)
+- [Deedforged Bestiary and Creature Creation](Deedforged_Bestiary_and_Creature_Creation.pdf)
+- [Deedforged Beyond the Ordinary](Deedforged_Beyond_the_Ordinary.pdf)
+- [Deedforged Combat Update v0.9](Deedforged_Combat_Update_v0.9.pdf)
+- [Deedforged Companions and Familiars](Deedforged_Companions_and_Familiars.pdf)
+- [Deedforged Equipment Traits and Mastery v0.10](Deedforged_Equipment_Traits_and_Mastery_v0.10.pdf)
+- [Deedforged Fantasy Playtest Rulebook](Deedforged_Fantasy_Playtest_Rulebook.pdf)
+- [Deedforged Game Masters Guide](Deedforged_Game_Masters_Guide.pdf)
+- [Deedforged Mounts and Vehicles](Deedforged_Mounts_and_Vehicles.pdf)
+- [Deedforged Origin Traits and Languages](Deedforged_Origin_Traits_and_Languages.pdf)
+- [Deedforged Shadows in the Dark Horror](Deedforged_Shadows_in_the_Dark_Horror.pdf)
+- [Deedforged Starbound Horizons Science Fiction](Deedforged_Starbound_Horizons_Science_Fiction.pdf)
+- [Deedforged Starter Rules](Deedforged_Starter_Rules.pdf)
+- [Deedforged The Artisans Handbook](Deedforged_The_Artisans_Handbook.pdf)
+- [Deedforged The Lantern at Reedwater](Deedforged_The_Lantern_at_Reedwater.pdf)
+- [Deedforged The Museum After Midnight](Deedforged_The_Museum_After_Midnight.pdf)
+- [Deedforged The Silent Signal](Deedforged_The_Silent_Signal.pdf)
+- [Deedforged Universal Core Rules](Deedforged_Universal_Core_Rules.pdf)
+- [ORC LicenseFINAL](ORC_LicenseFINAL.pdf)
+
+## License
+Game mechanics are Licensed Material under the ORC License; Deedforged brand, original artwork and story content are Reserved Material. See the [ORC notice](ORC-NOTICE.md) and the unchanged official [ORC license](ORC_LicenseFINAL.pdf).
