@@ -1,4 +1,4 @@
-# Deedforged PDF Library — v0.3.7
+# Deedforged PDF Library — v0.3.8
 
 Official standalone playtest books by Kurt Palmer. The Foundry system is maintained separately in [DeedForged-system](https://github.com/Allucardus/DeedForged-system).
 
@@ -6,6 +6,20 @@ Official standalone playtest books by Kurt Palmer. The Foundry system is maintai
 - [Starter Rules](Deedforged_Starter_Rules.pdf)
 - [Universal Core](Deedforged_Universal_Core_Rules.pdf)
 - [Current origin traits & languages rule](Deedforged_Origin_Traits_and_Languages.pdf) — supersedes earlier origin rules.
+
+## Scaling playtest adventures — v0.3.8
+
+All five new adventures are 32 pages, with GM background, read-aloud setup, four keyed scenes and maps, NPCs, pregenerated characters, creature stats and token images, encounter options and a playtest record.
+
+| Adventure | Genre | Power profile |
+| --- | --- | --- |
+| [The Bell of the Broken Pass](Deedforged_The_Bell_of_the_Broken_Pass.pdf) | Fantasy | Novice |
+| [Last Train to Sundown](Deedforged_Last_Train_to_Sundown.pdf) | Western | Beginner |
+| [Water Beneath the Ashes](Deedforged_Water_Beneath_the_Ashes.pdf) | Post-apocalyptic | Seasoned |
+| [The Quiet Orbit](Deedforged_The_Quiet_Orbit.pdf) | Science fiction | Veteran |
+| [The City of Glass](Deedforged_The_City_of_Glass.pdf) | Superhero | Veteran with earned advancement (not an additional starting tier) |
+
+[The Silent Signal](Deedforged_The_Silent_Signal.pdf) and [The Museum After Midnight](Deedforged_The_Museum_After_Midnight.pdf) each now have a creature-token appendix.
 
 ## All books and references
 - [Deedforged Ancestries and Origins](Deedforged_Ancestries_and_Origins.pdf)
