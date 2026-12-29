@@ -1,3 +1,18 @@
+# Deedforged PDF Library — v0.4.9 new handbooks
+
+New handbooks and the current defeat reference:
+- [Defeat and Recovery.pdf](Deedforged_Defeat_and_Recovery.pdf)
+- [Legendary Deeds.pdf](Deedforged_Legendary_Deeds.pdf)
+- [Strongholds and Settlements.pdf](Deedforged_Strongholds_and_Settlements.pdf)
+- [The Game Masters Handbook.pdf](Deedforged_The_Game_Masters_Handbook.pdf)
+- [The Power Designers Handbook.pdf](Deedforged_The_Power_Designers_Handbook.pdf)
+- [The Social Encounter Handbook.pdf](Deedforged_The_Social_Encounter_Handbook.pdf)
+- [Worlds Beyond.pdf](Deedforged_Worlds_Beyond.pdf)
+
+**Current core rules:** Raw Potential is d4−1 on every roll. Novice heroes start at 7 PH and 7 MH and choose one trained attribute. Trained matching natural dice give critical bonuses; ordinary health reaches 0 as defeat, never automatic death. Permanent player character death requires GM/player agreement. The earlier PDF editions below are being refreshed; these rules supersede any conflicting older wording. Foundry v0.4.9 is maintained in the separate [system repository](https://github.com/Allucardus/DeedForged-system). The official ORC License remains unchanged.
+
+---
+
 # Deedforged PDF Library — v0.4.1
 
 Finalized point costs, group-approved spending, GM approval requests, downtime resets, Dramatic Recovery as the only third-healing-attempt exception, and current shared point pools, personal story goals and thematic events, +1/-1 defense matchups, tiered crafting, Mob / Encounter / Solo roles, and new boss encounter rules. The official ORC license is unchanged.
