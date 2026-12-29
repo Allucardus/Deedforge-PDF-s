@@ -1,16 +1,16 @@
-# Deedforged PDF Library — v0.4.0
+# Deedforged PDF Library — v0.4.1
 
-Updated critical hits, shared point pools, personal story goals and thematic events, +1/-1 defense matchups, tiered crafting, Mob / Encounter / Solo roles, and new boss encounter rules. The official ORC license is unchanged.
+Finalized point costs, group-approved spending, GM approval requests, downtime resets, Dramatic Recovery as the only third-healing-attempt exception, and current shared point pools, personal story goals and thematic events, +1/-1 defense matchups, tiered crafting, Mob / Encounter / Solo roles, and new boss encounter rules. The official ORC license is unchanged.
 
 ## New: Boss Battles
 [Boss Battles](Deedforged_Boss_Battles.pdf) — creature roles, lair effects, phases, counterplay, five mapped campaign finales and five independent boss examples.
 
 ## The Fractured Horizon — expanded adventure path drafts
-- Book 1: [The Door Under the Mountain](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_1_The_Door_Under_the_Mountain_v0.4.0.pdf)
-- Book 2: [The Iron Road to Nowhere](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_2_The_Iron_Road_to_Nowhere_v0.4.0.pdf)
-- Book 3: [The City That Forgot the Sun](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_3_The_City_That_Forgot_the_Sun_v0.4.0.pdf)
-- Book 4: [The Last Light of Aster Station](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_4_The_Last_Light_of_Aster_Station_v0.4.0.pdf)
-- Book 5: [The War of Five Dawns](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_5_The_War_of_Five_Dawns_v0.4.0.pdf)
+- Book 1: [The Door Under the Mountain](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_1_The_Door_Under_the_Mountain_v0.4.1.pdf)
+- Book 2: [The Iron Road to Nowhere](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_2_The_Iron_Road_to_Nowhere_v0.4.1.pdf)
+- Book 3: [The City That Forgot the Sun](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_3_The_City_That_Forgot_the_Sun_v0.4.1.pdf)
+- Book 4: [The Last Light of Aster Station](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_4_The_Last_Light_of_Aster_Station_v0.4.1.pdf)
+- Book 5: [The War of Five Dawns](Fractured_Horizon/Deedforged_Fractured_Horizon_Book_5_The_War_of_Five_Dawns_v0.4.1.pdf)
 
 These are draft guides with colored read-aloud boxes, keyed locations, points and personal goals, creature profiles, boss objectives, calibrated 5-ft arena planning maps, and optional portal advancement. Existing starter adventures also have new reward pages. The Foundry system is maintained separately at [DeedForged-system](https://github.com/Allucardus/DeedForged-system).
 
